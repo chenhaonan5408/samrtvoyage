@@ -1,0 +1,70 @@
+# ===== 敏感信息（绝不提交）=====
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+secrets.json
+credentials.json
+*.secret
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+
+# ===== Node / 前端 =====
+node_modules/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== 日志、缓存与测试产物 =====
+logs/
+*.log
+.tmp/
+.tmp-*
+tmp/
+*.tmp
+.cache/
+playwright-report/
+test-results/
+.nyc_output/
+
+# ===== 本地数据库与备份 =====
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.bak
+*.orig
+
+# ===== 编辑器与操作系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~

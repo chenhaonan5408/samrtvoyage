@@ -1,0 +1,117 @@
+:root {
+  --paper: #eee8da;
+  --paper-deep: #e3dac8;
+  --surface: #fbf9f3;
+  --surface-raised: #fffefb;
+  --ink: #163a31;
+  --ink-soft: #2e554a;
+  --muted: #6f8179;
+  --muted-light: #94a199;
+  --line: rgba(22, 58, 49, 0.11);
+  --line-strong: rgba(22, 58, 49, 0.2);
+  --clay: #de6c44;
+  --clay-deep: #bd512d;
+  --clay-soft: #f7dfd2;
+  --sun: #edb965;
+  --sun-soft: #f7e9c8;
+  --sage: #a7c2a2;
+  --sage-soft: #e4eddf;
+  --sky: #a9ced3;
+  --sky-soft: #e2eff0;
+  --font-sans: 'Manrope Variable', 'Noto Sans SC Variable', 'Microsoft YaHei', sans-serif;
+  --font-serif: 'Noto Serif SC Variable', 'Songti SC', 'SimSun', serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-panel:
+    0 30px 80px rgba(23, 58, 49, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.85) inset;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  min-width: 320px;
+  overflow: hidden;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 12% 12%, rgba(237, 185, 101, 0.2), transparent 30%),
+    radial-gradient(circle at 92% 88%, rgba(167, 194, 162, 0.24), transparent 34%),
+    radial-gradient(circle at 75% 4%, rgba(222, 108, 68, 0.08), transparent 22%);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 450;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+textarea {
+  resize: none;
+}
+
+::selection {
+  background: var(--clay);
+  color: #fffaf0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
